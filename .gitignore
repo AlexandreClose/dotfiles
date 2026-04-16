@@ -1,0 +1,17 @@
+# Secrets and machine-local files
+*.local
+*.secret
+*.secrets
+.zsh_secrets
+
+# SSH private material
+ssh/id_*
+ssh/known_hosts*
+
+# Runtime/generated
+.DS_Store
+zsh/.zcompdump*
+config/karabiner/automatic_backups/
+config/gh/hosts.yml
+config/iterm2/sockets/
+config/raycast/extensions/node_modules/

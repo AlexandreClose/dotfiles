@@ -1,0 +1,212 @@
+{
+  "profiles" : [
+    {
+      "id" : "3A4135F7-93C7-48A5-ABA2-17BE96CAB69D",
+      "name" : "Default",
+      "workspaces" : [
+        {
+          "apps" : [
+            {
+              "autoOpen" : true,
+              "bundleIdentifier" : "com.jetbrains.intellij",
+              "iconPath" : "/Applications/IntelliJ IDEA.app/Contents/Resources/idea.icns",
+              "name" : "IntelliJ IDEA"
+            }
+          ],
+          "assignAppShortcut" : "cmd+ctrl+opt+shift+c",
+          "display" : "Built-in Retina Display",
+          "id" : "315204E2-E2CD-4071-B4D2-CDC78D120AFD",
+          "name" : "Code",
+          "openAppsOnActivation" : true,
+          "shortcut" : "cmd+ctrl+opt+c",
+          "symbolIconName" : "play.laptopcomputer"
+        },
+        {
+          "apps" : [
+            {
+              "bundleIdentifier" : "com.googlecode.iterm2",
+              "iconPath" : "/Applications/iTerm.app/Contents/Resources/iTerm2 App Icon for Release.icns",
+              "name" : "iTerm2"
+            },
+            {
+              "bundleIdentifier" : "dev.warp.Warp-Stable",
+              "iconPath" : "/Applications/Warp.app/Contents/Resources/Warp.icns",
+              "name" : "Warp"
+            }
+          ],
+          "assignAppShortcut" : "cmd+ctrl+opt+shift+t",
+          "display" : "Built-in Retina Display",
+          "id" : "04AA1A0E-2D1D-46ED-BB83-4F8F1A2E9432",
+          "name" : "Term",
+          "openAppsOnActivation" : true,
+          "shortcut" : "cmd+ctrl+opt+t",
+          "symbolIconName" : "apple.terminal.fill"
+        },
+        {
+          "apps" : [
+            {
+              "autoOpen" : true,
+              "bundleIdentifier" : "com.apple.Safari",
+              "iconPath" : "/System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/Resources/AppIcon.icns",
+              "name" : "Safari"
+            },
+            {
+              "bundleIdentifier" : "com.google.Chrome",
+              "iconPath" : "/Applications/Google Chrome.app/Contents/Resources/app.icns",
+              "name" : "Google Chrome"
+            },
+            {
+              "bundleIdentifier" : "com.openai.atlas",
+              "iconPath" : "/Applications/ChatGPT Atlas.app/Contents/Resources/AppIcon.icns",
+              "name" : "ChatGPT Atlas"
+            }
+          ],
+          "assignAppShortcut" : "cmd+ctrl+opt+shift+w",
+          "display" : "Built-in Retina Display",
+          "id" : "A553DE24-2DF5-4B6F-9551-6C290F0FF510",
+          "name" : "Web",
+          "openAppsOnActivation" : true,
+          "shortcut" : "cmd+ctrl+opt+w",
+          "symbolIconName" : "globe"
+        },
+        {
+          "apps" : [
+            {
+              "bundleIdentifier" : "com.openai.codex",
+              "iconPath" : "/Applications/Codex.app/Contents/Resources/electron.icns",
+              "name" : "Codex"
+            }
+          ],
+          "assignAppShortcut" : "cmd+ctrl+opt+shift+a",
+          "display" : "Built-in Retina Display",
+          "id" : "DC8BEC1E-DE5A-4753-8C52-287AC0899AE6",
+          "name" : "AI",
+          "openAppsOnActivation" : true,
+          "shortcut" : "cmd+ctrl+opt+a",
+          "symbolIconName" : "brain"
+        },
+        {
+          "apps" : [
+            {
+              "bundleIdentifier" : "com.electron.ollama",
+              "iconPath" : "/Applications/Ollama.app/Contents/Resources/icon.icns",
+              "name" : "Ollama"
+            },
+            {
+              "bundleIdentifier" : "ai.elementlabs.lmstudio",
+              "iconPath" : "/Applications/LM Studio.app/Contents/Resources/icon.icns",
+              "name" : "LM Studio"
+            }
+          ],
+          "assignAppShortcut" : "cmd+ctrl+opt+shift+l",
+          "display" : "Built-in Retina Display",
+          "id" : "81EDB205-24CB-4D21-BD96-BAA36AA9FB2A",
+          "name" : "LLM",
+          "openAppsOnActivation" : false,
+          "shortcut" : "cmd+ctrl+opt+l",
+          "symbolIconName" : "pencil.line"
+        },
+        {
+          "apps" : [
+            {
+              "bundleIdentifier" : "net.whatsapp.WhatsApp",
+              "iconPath" : "/Applications/WhatsApp.app/Contents/Resources/AppIcon.icns",
+              "name" : "‎WhatsApp"
+            },
+            {
+              "bundleIdentifier" : "com.microsoft.teams2",
+              "iconPath" : "/Applications/Microsoft Teams.app/Contents/Resources/AppIcon.icns",
+              "name" : "Microsoft Teams"
+            },
+            {
+              "bundleIdentifier" : "com.hnc.Discord",
+              "iconPath" : "/Applications/Discord.app/Contents/Resources/electron.icns",
+              "name" : "Discord"
+            },
+            {
+              "bundleIdentifier" : "com.apple.Safari.WebApp.E3B2EAC1-B67D-42DA-80E9-123CAFBF31A8",
+              "iconPath" : "/Users/alex/Applications/Outlook.app/Contents/Resources/ApplicationIcon.icns",
+              "name" : "Outlook"
+            }
+          ],
+          "assignAppShortcut" : "cmd+ctrl+opt+shift+@",
+          "display" : "Built-in Retina Display",
+          "id" : "0CCB2CC5-095E-4EF6-B279-B673AAC7FACC",
+          "name" : "@",
+          "openAppsOnActivation" : false,
+          "shortcut" : "cmd+ctrl+opt+@",
+          "symbolIconName" : "link"
+        },
+        {
+          "apps" : [
+            {
+              "bundleIdentifier" : "com.nvidia.gfnpc.mall",
+              "iconPath" : "/Applications/GeForceNOW.app/Contents/Resources/cefsimple.icns",
+              "name" : "NVIDIA GeForce NOW"
+            },
+            {
+              "bundleIdentifier" : "com.valvesoftware.steam",
+              "iconPath" : "/Applications/Steam.app/Contents/Resources/Steam.icns",
+              "name" : "Steam"
+            }
+          ],
+          "assignAppShortcut" : "cmd+ctrl+opt+shift+g",
+          "display" : "Built-in Retina Display",
+          "id" : "C746FFC1-3003-4EF5-8553-17B06939EAD1",
+          "name" : "Gaming",
+          "openAppsOnActivation" : false,
+          "shortcut" : "cmd+ctrl+opt+g",
+          "symbolIconName" : "gamecontroller.fill"
+        },
+        {
+          "apps" : [
+            {
+              "bundleIdentifier" : "com.apple.Safari.WebApp.D1973DD3-F9C5-4A32-BA1A-FCC61BDF47AE",
+              "iconPath" : "/Users/alex/Applications/Notion.app/Contents/Resources/ApplicationIcon.icns",
+              "name" : "Notion"
+            },
+            {
+              "autoOpen" : true,
+              "bundleIdentifier" : "com.todoist.mac.Todoist",
+              "iconPath" : "/Applications/Todoist.app/Contents/Resources/icon.icns",
+              "name" : "Todoist"
+            },
+            {
+              "bundleIdentifier" : "com.apple.Safari.WebApp.6BAB5A88-401C-487F-A903-749FE99E9B36",
+              "iconPath" : "/Users/alex/Applications/Worddive.app/Contents/Resources/ApplicationIcon.icns",
+              "name" : "Worddive"
+            }
+          ],
+          "assignAppShortcut" : "cmd+ctrl+opt+shift+p",
+          "display" : "Built-in Retina Display",
+          "id" : "1ACABC25-57BC-4CA5-8339-AC1AF72015B7",
+          "name" : "Productivity",
+          "openAppsOnActivation" : true,
+          "shortcut" : "cmd+ctrl+opt+p",
+          "symbolIconName" : "lightbulb.max"
+        },
+        {
+          "apps" : [
+            {
+              "bundleIdentifier" : "com.apple.Safari.WebApp.11B4F7B1-B5EB-4ED1-A44E-68400418606A",
+              "iconPath" : "/Users/alex/Applications/YT Music.app/Contents/Resources/ApplicationIcon.icns",
+              "name" : "YT Music"
+            },
+            {
+              "bundleIdentifier" : "com.apple.Safari.WebApp.452EA2FB-8650-4F01-B53B-4AB58AD50870",
+              "iconPath" : "/Users/alex/Applications/YouTube.app/Contents/Resources/ApplicationIcon.icns",
+              "name" : "YouTube"
+            }
+          ],
+          "assignAppShortcut" : "cmd+ctrl+opt+shift+m",
+          "display" : "Built-in Retina Display",
+          "id" : "D63E47CB-D0D0-4244-B7CE-24AD46ABA25B",
+          "name" : "Media",
+          "openAppsOnActivation" : false,
+          "shortcut" : "cmd+ctrl+opt+m",
+          "symbolIconName" : "music.note"
+        }
+      ]
+    }
+  ]
+}

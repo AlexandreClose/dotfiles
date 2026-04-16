@@ -1,0 +1,52 @@
+# Added by OrbStack: 'orb' SSH host for Linux machines
+# This only works if it's at the top of ssh_config (before any Host blocks).
+# This won't be added again if you remove it.
+Include ~/.orbstack/ssh/config
+
+Host *
+  AddKeysToAgent yes
+  UseKeychain yes
+  ControlMaster auto
+  ControlPath ~/.ssh/cm-%r@%h:%p
+  ControlPersist 10m 
+  IdentityFile ~/.ssh/id_ed25519
+
+Host vps
+    HostName 151.115.84.82
+    User root
+    Port 22
+
+Host dev1
+    HostName 10.198.0.91
+    User zzadm32980
+    Port 22
+
+Host dev2
+    HostName 10.198.0.92
+    User zzadm32980
+    Port 22
+
+Host dev3
+    HostName 10.198.0.104
+    User zzadm32980
+    Port 22
+
+Host prod1
+    HostName 10.198.224.5
+    User zzadm32980
+    Port 22
+
+Host prod2
+    HostName 10.198.224.6
+    User zzadm32980
+    Port 22
+
+Host prod3
+    HostName 10.198.128.153
+    User zzadm32980
+    Port 22
+
+Host jenkins
+    HostName 10.195.224.40
+    User zzadm32980
+    Port 22

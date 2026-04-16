@@ -1,0 +1,9 @@
+[credential]
+	helper = osxkeychain
+[color]
+	ui = auto
+[user]
+	name = AlexandreClose
+	email = alexandre.close@gmail.com
+[core]
+	autocrlf = input
