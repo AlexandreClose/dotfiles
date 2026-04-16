@@ -15,3 +15,4 @@ alias dcprod2='docker context use prod2'
 alias dcdev3='docker context use dev3'
 alias dcprod3='docker context use prod3'
 alias ktopic="$HOME/scripts/ktopic.sh"
+alias updatedb="SSH_TARGET=dev1 MYSQL_USER=tm-iadata-sql MYSQL_PASSWORD=SVZsaUjMd4mMx4wrFB8cM8z3 ~/scripts/update-iadata-dump.sh"

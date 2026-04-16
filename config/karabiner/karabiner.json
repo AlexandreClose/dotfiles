@@ -22,6 +22,24 @@
                 ]
             },
             {
+                "description": "Right Cmd -> Cmd + Ctrl + Option",
+                "manipulators": [
+                {
+                    "from": {
+                        "key_code": "right_command",
+                        "modifiers": { "optional": ["any"] }
+                    },
+                    "to": [
+                    {
+                        "key_code": "left_command",
+                        "modifiers": ["left_control", "left_option"]
+                    }
+                    ],
+                    "type": "basic"
+                }
+                ]
+            },
+            {
                 "description": "Change spacebar to left_shift. (Post spacebar if pressed alone)",
                 "enabled": false,
                 "manipulators": [
