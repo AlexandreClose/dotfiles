@@ -4,8 +4,8 @@
 Include ~/.orbstack/ssh/config
 
 Host *
-  AddKeysToAgent yes
-  UseKeychain yes
+  AddKeysToAgent no
+  UseKeychain no
   ControlMaster auto
   ControlPath ~/.ssh/cm-%r@%h:%p
   ControlPersist 10m 

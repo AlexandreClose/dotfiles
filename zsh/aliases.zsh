@@ -14,5 +14,9 @@ alias dcdev2='docker context use dev2'
 alias dcprod2='docker context use prod2'
 alias dcdev3='docker context use dev3'
 alias dcprod3='docker context use prod3'
-alias ktopic="$HOME/scripts/ktopic.sh"
-alias updatedb="SSH_TARGET=dev1 MYSQL_USER=tm-iadata-sql MYSQL_PASSWORD=SVZsaUjMd4mMx4wrFB8cM8z3 ~/scripts/update-iadata-dump.sh"
+alias ktopic="$HOME/sources/iadata-dev-tools//ktopic.sh"
+alias updb="SSH_TARGET=dev1 MYSQL_USER=tm-iadata-sql MYSQL_PASSWORD=SVZsaUjMd4mMx4wrFB8cM8z3 $HOME/sources/iadata-dev-tools/update-iadata-dump.sh"
+alias start="$HOME/sources/iadata-dev-tools/start-stack.sh"
+alias up="$HOME/sources/iadata-dev-tools/iadata-stack.sh"
+alias sshon='ssh-add -t 12h ~/.ssh/id_ed25519'
+alias sshoff='ssh-add -D'
